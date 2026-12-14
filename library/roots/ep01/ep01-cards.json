@@ -1,0 +1,135 @@
+{
+  "title": "四级词根 · 第一集（灵动版）",
+  "episode": 1,
+  "voice_note": "中文讲解 + 英文单词，温柔平静",
+  "cards": [
+    {
+      "type": "title",
+      "main": "CET4 词根",
+      "sub": "第一集",
+      "foot": "三个词根 · 十五个词",
+      "audio": "四级词根播客，第一集。今天讲三个词根，一共能牵出十五个词。"
+    },
+    {
+      "type": "root",
+      "root": "stinct",
+      "meaning": "刺 · 戳",
+      "audio": "第一个词根，stinct。它的意思是刺，是戳。"
+    },
+    {
+      "type": "word",
+      "word": "instinct",
+      "parts": [["in", "向内"], ["stinct", "刺"]],
+      "meaning": "本能",
+      "example": "the instinct for autonomy",
+      "audio": "instinct。in 表示向内，stinct 是刺。心里被戳了一下，那就是本能。比如，the instinct for autonomy，自主的本能。"
+    },
+    {
+      "type": "word",
+      "word": "distinct",
+      "parts": [["dis", "分开"], ["stinct", "刺"]],
+      "meaning": "明显的 · 不同的",
+      "example": "two distinct problems",
+      "audio": "distinct。dis 表示分开，stinct 是刺。分开着戳，各自分明，那就是明显的，不同的。比如，two distinct problems，两个不同的问题。"
+    },
+    {
+      "type": "word",
+      "word": "extinct",
+      "parts": [["ex", "出去"], ["stinct", "刺"]],
+      "meaning": "灭绝的",
+      "example": "an extinct animal",
+      "audio": "extinct。ex 表示出去，stinct 是刺。戳没了，刺都不在了，那就是灭绝的。比如，an extinct animal，一种已灭绝的动物。"
+    },
+    {
+      "type": "word",
+      "word": "distinguish",
+      "parts": [["dis", "分开"], ["stingu", "刺"], ["ish", "动词"]],
+      "meaning": "区分 · 分辨",
+      "example": "distinguish right from wrong",
+      "audio": "distinguish。还是 stinct 那一家。把东西分开认出来，就是区分。比如，distinguish right from wrong，分辨对错。"
+    },
+    {
+      "type": "root",
+      "root": "just",
+      "meaning": "公正 · 合乎法",
+      "audio": "第二个词根，just。它的意思是公正的，合乎法的。"
+    },
+    {
+      "type": "word",
+      "word": "justify",
+      "parts": [["just", "公正"], ["ify", "使……"]],
+      "meaning": "证明正当",
+      "example": "justify the decision",
+      "audio": "justify。让一件事显得合乎道理，那就是证明它正当。比如，justify the decision，为这个决定辩护。"
+    },
+    {
+      "type": "word",
+      "word": "adjust",
+      "parts": [["ad", "朝向"], ["just", "正"]],
+      "meaning": "调整",
+      "example": "adjust the plan",
+      "audio": "adjust。ad 表示朝向，just 是正。朝正的方向挪一挪，那就是调整。比如，adjust the plan，调整计划。"
+    },
+    {
+      "type": "word",
+      "word": "unjust",
+      "parts": [["un", "不"], ["just", "公正"]],
+      "meaning": "不公正的",
+      "example": "an unjust rule",
+      "audio": "unjust。un 表示不，那就是不公正的。"
+    },
+    {
+      "type": "word",
+      "word": "injury",
+      "parts": [["in", "不"], ["jur", "法"], ["y", "名词"]],
+      "meaning": "伤害",
+      "example": "a minor injury",
+      "audio": "injury。in 表示不，jur 和 just 是同一家。不法之举造成的，那就是伤害。比如，a minor injury，轻伤。"
+    },
+    {
+      "type": "root",
+      "root": "phas",
+      "meaning": "显现 · 露出来",
+      "audio": "第三个词根，phas。它的意思是显现，让东西露出来。"
+    },
+    {
+      "type": "word",
+      "word": "emphasis",
+      "parts": [["em", "进入"], ["phas", "显现"], ["is", "名词"]],
+      "meaning": "强调",
+      "example": "place emphasis on",
+      "audio": "emphasis。em 表示进入，phas 是显现。让一件事特别显现出来，那就是强调。记住搭配，place emphasis on，把重点放在什么上面。"
+    },
+    {
+      "type": "word",
+      "word": "phase",
+      "parts": [["phas", "显现"], ["e", "名词"]],
+      "meaning": "阶段",
+      "example": "the first phase",
+      "audio": "phase。显现出来的一段时间，那就是阶段。比如，the first phase，第一阶段。"
+    },
+    {
+      "type": "word",
+      "word": "phenomenon",
+      "parts": [["phen", "显现"], ["omen", "征兆"], ["on", "名词"]],
+      "meaning": "现象",
+      "example": "a natural phenomenon",
+      "audio": "phenomenon。显现出来的东西，那就是现象。比如，a natural phenomenon，一种自然现象。"
+    },
+    {
+      "type": "swap",
+      "pairs": [
+        ["instinct", "natural inclination", "天性"],
+        ["emphasis", "focus on", "把重点放在"],
+        ["distinguish", "tell apart", "分辨开"]
+      ],
+      "audio": "最后，今天这三组词，对应四级阅读里最常见的三种替换。instinct，换成 natural inclination，天性。emphasis，换成 focus on，把重点放在。distinguish，换成 tell apart，分辨开。"
+    },
+    {
+      "type": "end",
+      "main": "明天讲下一组",
+      "sub": "第二集 · spect / port / dict",
+      "audio": "今天就到这里。明天讲下一组。"
+    }
+  ]
+}

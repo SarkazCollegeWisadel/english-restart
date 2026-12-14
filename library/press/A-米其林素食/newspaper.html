@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#faf8f2">
+<title>米其林三星素食餐厅 · 英语重启</title>
+<style>
+:root{--paper:#faf8f2;--ink:#252d2c;--red:#993d24;--quiet:#70695f;--line:#dbd6ca;--ser:Georgia,"Times New Roman","Songti SC",SimSun,serif}*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.8 system-ui,"Microsoft YaHei",sans-serif}
+main{width:min(760px,92%);margin:0 auto 5rem}
+header{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);align-items:center;padding:18px 0 15px;font-size:14px}
+a{color:var(--red);text-decoration:none}
+h1{font:normal clamp(32px,5.4vw,48px)/1.35 var(--ser);margin:40px 0 8px}
+h1 em{display:block;color:var(--red);font-size:.75em;margin-top:8px;letter-spacing:-.02em}
+small{color:var(--quiet);display:block;line-height:1.65}
+.bar{position:sticky;top:0;background:var(--paper);padding:10px 0 6px;z-index:1;border-bottom:1px solid var(--line);margin-top:16px}
+button,summary{cursor:pointer;font:inherit;color:inherit}
+.controls{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+button{background:none;border:none;padding:8px 12px;font-size:14px;min-height:42px}
+.controls button{border-radius:30px}
+#zh{margin-left:auto;color:var(--red);border:1px solid var(--line)}
+.controls [aria-pressed=true]{background:#273c38;color:white}
+audio{display:block;width:100%;height:44px;margin-top:6px}
+#hint{margin:15px 0 0;font-size:13px;color:var(--quiet)}
+.row{display:grid;grid-template-columns:2.2em minmax(0,1fr);width:100%;text-align:left;font:italic 21px/1.6 var(--ser);padding:18px 8px;border-bottom:1px solid var(--line);scroll-margin-block:180px 38px;transition:background-color .22s}
+.row i{font:normal 13px/2.6 var(--ser);color:var(--quiet)}
+.row strong{display:block;font:400 16px/1.75 system-ui,"Microsoft YaHei",sans-serif;margin-top:8px;color:#655c51}
+.hide strong{display:none}
+.row.active{background:#f3e6d4;color:var(--red);box-shadow:inset 3px 0 var(--red)}
+.row:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--red)}
+@media(hover:hover){.row:hover{background:#f4eee1}}
+#more{overflow-wrap:anywhere}#more h1{font-size:1.55em}#more h2{font-size:1.18em;margin-top:42px}
+#more p{font:19px/1.8 var(--ser)}#more li{margin:10px 0}
+#more blockquote{margin:1em 0;color:var(--quiet);border-left:2px solid var(--line);padding-left:12px}
+#more blockquote p{font-size:15px}#more strong{color:var(--red)}
+table{border-collapse:collapse;width:100%;font-size:15px}td,th{text-align:left;min-width:7em;padding:10px;vertical-align:top;border:1px solid var(--line)}td:first-child,th:first-child{min-width:2.1em}
+.table{overflow-x:auto;max-width:100%}hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+#more h2,#more details{scroll-margin-top:145px}
+footer{display:flex;justify-content:space-between;margin-top:4rem;font-size:14px}
+summary{font-weight:600;color:#753420;padding:15px 0;border-top:1px solid var(--line)}
+#more>details:first-child{margin-top:24px}
+@media(max-width:580px){h1{font-size:28px;margin-top:24px}.row{font-size:19px;grid-template-columns:1.8em 1fr}.row strong{font-size:15px}main{width:91%}td,th{padding:7px}button{padding-inline:10px}.controls{gap:4px}}
+</style>
+</head>
+<body>
+<main>
+<header><a href="../../../index.html#press">← 返回听读库</a><span>报纸　A · 入门</span></header>
+<h1>米其林三星素食餐厅<em lang="en">A Vegan Restaurant Wins Three Michelin Stars</em></h1>
+<small>2025 年 12 月 CET4 仔细阅读 Passage 1（第3套）245 词</small>
+<div class="bar">
+<div class="controls"></div>
+<audio id="au" controls preload="metadata" aria-label="听读播放器"></audio>
+</div>
+<p id="hint"></p>
+<div id="lines" class="hide"></div>
+<article id="more"></article>
+<footer><a href="../../../index.html#press">← 返回听读库</a><a href="#top">回到开头 ↑</a></footer>
+</main>
+<script>
+const item={"group":"press","title":"米其林三星素食餐厅","en":"A Vegan Restaurant Wins Three Michelin Stars","tag":"报纸　A · 入门","folder":"library/press/A-米其林素食","tracks":[["原速","full_en.mp3",113.28],["慢速","slow_en.mp3",133.253]],"films":[["纯英文","CET4-报纸-A-米其林素食-纯英文.mp4",115.2],["中英对照","CET4-报纸-A-米其林素食.mp4",115.2]],"read":"library/press/A-米其林素食/newspaper.html"}, lines=[{"i":1,"en":"New York's Eleven Madison Park became the first vegan restaurant to receive three Michelin stars, the highest rating a restaurant can achieve.","zh":"纽约的十一麦迪逊公园餐厅成为首家获得米其林三星的素食餐厅，这是餐厅能获得的最高评级。","start":0.0,"end":10.32},{"i":2,"en":"The award, in the 2024 Michelin guide, was a major milestone for plant-based dining.","zh":"这个奖项出自 2024 年米其林指南，是植物性餐饮的一个重要里程碑。","start":10.32,"end":17.44},{"i":3,"en":"Eleven Madison Park was founded in 1998 and became one of the world's most celebrated restaurants, earning three Michelin stars in 2017 for its lavish tasting menus featuring high-end ingredients like lobster and duck.","zh":"十一麦迪逊公园餐厅创立于 1998 年，成为世界上最负盛名的餐厅之一，2017 年凭借以龙虾和鸭肉等高端食材为特色的豪华品鉴菜单获得米其林三星。","start":17.44,"end":35.48},{"i":4,"en":"In 2021, chef Daniel Humm made the dramatic decision to remove all animal products from the menu, a move that shocked the fine dining world.","zh":"2021 年，主厨丹尼尔·胡姆做出了一个戏剧性的决定：把所有动物制品从菜单上去掉，这一举动震动了高级餐饮界。","start":35.48,"end":46.44},{"i":5,"en":"Humm said he wanted to help build a more sustainable food system.","zh":"胡姆说，他想帮助建立一个更可持续的食品体系。","start":46.44,"end":51.32},{"i":6,"en":"He believed the current food system, with its heavy reliance on animal agriculture, was not sustainable.","zh":"他认为，当前这个严重依赖畜牧业的食品体系是不可持续的。","start":51.32,"end":58.92},{"i":7,"en":"We knew this was going to be the hardest thing we've ever done, Humm said.","zh":"胡姆说：我们知道这将会是我们做过的最难的事。","start":58.92,"end":63.64},{"i":8,"en":"But even if we fail, it was worth trying.","zh":"但即使我们失败了，也值得一试。","start":63.64,"end":67.0},{"i":9,"en":"The restaurant lost its three-star rating following the switch to a fully plant-based menu.","zh":"在转向全植物菜单之后，这家餐厅失去了三星评级。","start":67.0,"end":74.36},{"i":10,"en":"Michelin's 2022 New York guide awarded Eleven Madison Park only one star but praised the restaurant's bold and forward-thinking vision for the future of fine dining.","zh":"米其林 2022 年纽约指南只给了十一麦迪逊公园餐厅一颗星，但称赞了它对高级餐饮未来的大胆而前瞻的愿景。","start":74.36,"end":85.08},{"i":11,"en":"However, the restaurant persisted, and the gamble paid off.","zh":"然而，这家餐厅坚持了下来，这场赌注得到了回报。","start":85.08,"end":89.32},{"i":12,"en":"In 2024, Michelin restored all three stars, making Eleven Madison Park the first vegan restaurant in the world to achieve this distinction.","zh":"2024 年，米其林恢复了全部三星，使十一麦迪逊公园餐厅成为世界上首家获此殊荣的素食餐厅。","start":89.32,"end":101.36},{"i":13,"en":"Gwendal Poullennec, the international director of the Michelin Guides, said the award was a recognition of the increasing importance of plant-based cuisine in the fine dining world.","zh":"米其林指南国际总监格温达尔·普莱内克说，这个奖项是对植物性料理在高级餐饮界日益增长的重要性的认可。","start":101.36,"end":113.28}];
+const $=s=>document.querySelector(s), au=$('#au'), txt=$('#lines'), hint=$('#hint');
+let track=0,active=-1,stopAt=-1,follow=true;
+function tryPlay(){au.play().catch(e=>{if(e.name!=='AbortError')hint.textContent='播放没有开始。请点播放器的播放键重试。'})}
+function loadTrack(n,play=false){
+  const t=track<2&&n<2&&au.duration?au.currentTime/au.duration:0;
+  track=n;stopAt=-1;active=-1;
+  document.querySelectorAll('.track').forEach((btn,i)=>btn.setAttribute('aria-pressed',i===n));
+  au.src=item.tracks[n][1];au.currentTime=t*item.tracks[n][2];
+  if(play) tryPlay();
+}
+item.tracks.forEach(([label],i)=>{
+ const b=document.createElement('button');b.className='track';b.textContent=label;
+ b.onclick=()=>{if(track!==i)loadTrack(i,true);else{stopAt=-1;tryPlay()}};
+ $('.controls').append(b);
+});
+if(item.group==='press'){
+ const b=document.createElement('button');b.id='zh';b.textContent='显示中文';b.setAttribute('aria-expanded','false');
+ b.onclick=()=>{const hidden=txt.classList.toggle('hide');b.textContent=hidden?'显示中文':'隐藏中文';b.setAttribute('aria-expanded',String(!hidden))};
+ $('.controls').append(b);
+}
+loadTrack(0);
+if(lines.length){
+ const total=lines[lines.length-1].end;
+ const scale=()=>item.tracks[track][2]/total;
+ hint.textContent='点一句，单独听这一句。点原速或慢速，接着听整篇。';
+ const followBtn=document.createElement('button');followBtn.textContent='跟随';followBtn.setAttribute('aria-pressed','true');
+ followBtn.onclick=()=>{follow=!follow;followBtn.setAttribute('aria-pressed',String(follow))};
+ $('.controls').insertBefore(followBtn,$('#zh'));
+ const rows=lines.map((line,i)=>{
+  const row=document.createElement('button');row.className='row';
+  const no=document.createElement('i'),body=document.createElement('span');
+  no.textContent=String(i+1).padStart(2,'0');
+  body.textContent=line.en||line.text;
+  if(line.en)body.lang='en';else body.style.fontStyle='normal';
+  if(line.zh){const zh=document.createElement('strong');zh.lang='zh';zh.textContent=line.zh;body.append(zh)}
+  row.append(no,body);txt.append(row);
+  row.onclick=()=>{stopAt=line.end*scale();au.currentTime=line.start*scale();highlight(i);tryPlay()};
+  return row;
+ });
+ function highlight(i){
+  if(active===i&&rows[i]?.classList.contains('active'))return;
+  active=i;rows.forEach((r,k)=>r.classList.toggle('active',k===i));
+  const row=rows[i];if(!row||!follow||au.paused||stopAt>=0)return;
+  const box=row.getBoundingClientRect();
+  if(box.bottom>innerHeight-35||box.top<$('.bar').offsetHeight+12)row.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+ }
+ function tick(){
+  if(stopAt>0&&au.currentTime>=stopAt-.018){const end=stopAt;stopAt=-1;au.pause();au.currentTime=end;return}
+  if(au.paused)return;
+  const t=au.currentTime/scale();
+  highlight(lines.findIndex(x=>x.start<=t&&x.end>t));
+ }
+ let raf;
+ function walk(){tick();if(!au.paused)raf=requestAnimationFrame(walk)}
+ au.onplaying=()=>{cancelAnimationFrame(raf);walk()};
+ au.ontimeupdate=tick;
+ au.onended=()=>{stopAt=-1;highlight(-1)};
+}
+const note=$('#more');
+if(note.children.length){
+ const parts=[...note.children];let section;
+ for(const part of parts){
+  if(part.tagName==='H1'){part.remove();continue}
+  if(part.tagName==='H2'){
+   section=document.createElement('details');
+   const s=document.createElement('summary');s.textContent=part.textContent;
+   section.append(s);note.append(section);part.remove()
+  }else if(section)section.append(part);
+ }
+ if(item.group==='listen'){
+  hint.textContent='先听一遍。需要时，展开下面的英文原文或逐句对照。';
+  note.querySelectorAll(':scope > blockquote,:scope > hr').forEach(x=>x.hidden=true);
+  const info=document.createElement('details');
+  info.innerHTML='<summary>文本出处</summary>';
+  note.querySelectorAll(':scope > blockquote').forEach(x=>{x.hidden=false;info.append(x)});
+  if(info.children.length>1)note.append(info);
+ }
+}
+</script>
+</body></html>

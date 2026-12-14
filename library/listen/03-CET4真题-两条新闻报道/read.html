@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#faf8f2">
+<title>四级听力 · 两条新闻 · 英语重启</title>
+<style>
+:root{--paper:#faf8f2;--ink:#252d2c;--red:#993d24;--quiet:#70695f;--line:#dbd6ca;--ser:Georgia,"Times New Roman","Songti SC",SimSun,serif}*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.8 system-ui,"Microsoft YaHei",sans-serif}
+main{width:min(760px,92%);margin:0 auto 5rem}
+header{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);align-items:center;padding:18px 0 15px;font-size:14px}
+a{color:var(--red);text-decoration:none}
+h1{font:normal clamp(32px,5.4vw,48px)/1.35 var(--ser);margin:40px 0 8px}
+h1 em{display:block;color:var(--red);font-size:.75em;margin-top:8px;letter-spacing:-.02em}
+small{color:var(--quiet);display:block;line-height:1.65}
+.bar{position:sticky;top:0;background:var(--paper);padding:10px 0 6px;z-index:1;border-bottom:1px solid var(--line);margin-top:16px}
+button,summary{cursor:pointer;font:inherit;color:inherit}
+.controls{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+button{background:none;border:none;padding:8px 12px;font-size:14px;min-height:42px}
+.controls button{border-radius:30px}
+#zh{margin-left:auto;color:var(--red);border:1px solid var(--line)}
+.controls [aria-pressed=true]{background:#273c38;color:white}
+audio{display:block;width:100%;height:44px;margin-top:6px}
+#hint{margin:15px 0 0;font-size:13px;color:var(--quiet)}
+.row{display:grid;grid-template-columns:2.2em minmax(0,1fr);width:100%;text-align:left;font:italic 21px/1.6 var(--ser);padding:18px 8px;border-bottom:1px solid var(--line);scroll-margin-block:180px 38px;transition:background-color .22s}
+.row i{font:normal 13px/2.6 var(--ser);color:var(--quiet)}
+.row strong{display:block;font:400 16px/1.75 system-ui,"Microsoft YaHei",sans-serif;margin-top:8px;color:#655c51}
+.hide strong{display:none}
+.row.active{background:#f3e6d4;color:var(--red);box-shadow:inset 3px 0 var(--red)}
+.row:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--red)}
+@media(hover:hover){.row:hover{background:#f4eee1}}
+#more{overflow-wrap:anywhere}#more h1{font-size:1.55em}#more h2{font-size:1.18em;margin-top:42px}
+#more p{font:19px/1.8 var(--ser)}#more li{margin:10px 0}
+#more blockquote{margin:1em 0;color:var(--quiet);border-left:2px solid var(--line);padding-left:12px}
+#more blockquote p{font-size:15px}#more strong{color:var(--red)}
+table{border-collapse:collapse;width:100%;font-size:15px}td,th{text-align:left;min-width:7em;padding:10px;vertical-align:top;border:1px solid var(--line)}td:first-child,th:first-child{min-width:2.1em}
+.table{overflow-x:auto;max-width:100%}hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+#more h2,#more details{scroll-margin-top:145px}
+footer{display:flex;justify-content:space-between;margin-top:4rem;font-size:14px}
+summary{font-weight:600;color:#753420;padding:15px 0;border-top:1px solid var(--line)}
+#more>details:first-child{margin-top:24px}
+@media(max-width:580px){h1{font-size:28px;margin-top:24px}.row{font-size:19px;grid-template-columns:1.8em 1fr}.row strong{font-size:15px}main{width:91%}td,th{padding:7px}button{padding-inline:10px}.controls{gap:4px}}
+</style>
+</head>
+<body>
+<main>
+<header><a href="../../../index.html#listen">← 返回听读库</a><span>月下精听　03</span></header>
+<h1>四级听力 · 两条新闻<em lang="en">News reports · Section A</em></h1>
+<small>2025 年 12 月 CET4 听力第二套 · 整理版 · 月下合成朗读</small>
+<div class="bar">
+<div class="controls"></div>
+<audio id="au" controls preload="metadata" aria-label="听读播放器"></audio>
+</div>
+<p id="hint"></p>
+<div id="lines" class="hide"></div>
+<article id="more"><h1>英语简报 · 精听包：CET4 真题精听 · Section A 两条新闻报道</h1>
+<blockquote>
+<p>素材来源：2025 年 12 月大学英语四级考试 听力第二套（新东方四六级网整理的网络版原文）<br />
+原文地址：https://cet4-6.xdf.cn/202512/15047558.html</p>
+</blockquote>
+<hr />
+<h2>一、裸听版英文原文（先别看中文）</h2>
+<p>A terrified cat has survived a five-mile round trip under the engine cover of a car on a school run.</p>
+<p>The black cat was found curled up under the engine cover of David King's car when he decided to do an oil check after dropping his grandson off at school in Kent.</p>
+<p>Mr King's wife said her husband had come running in and was shouting for me to come and have a look.</p>
+<p>We weren't even sure it was alive, so I gently pushed it with a stick to check it was breathing, and saw it was a terrified little cat.</p>
+<p>It reversed even further into the engine and was stuck.</p>
+<p>I tried to reach it, but it was too far down, and there wasn't any way I could get it out.</p>
+<p>Following a rescue by UK charity Cats Protection, the four-year-old cat was later reunited with its owner, Mr King's neighbour.</p>
+<p>In less than a month, the Special Olympics Spring Games will make a return to Fayetteville.</p>
+<p>The games are coming back for the first time in five years.</p>
+<p>The event will take place at Methodist University.</p>
+<p>Event organiser Benjamin Covasa says he's excited that athletes will get a chance to come back and demonstrate their abilities.</p>
+<p>Organisers expect about a hundred athletes will come out to compete in Fayetteville.</p>
+<p>They will have a variety of events to choose from, including running, throwing and jumping.</p>
+<p>There will also be a fun tent for children.</p>
+<p>Covasa said it's rewarding to see athletes with special needs triumph in the games.</p>
+<hr />
+<h2>二、听力练习（先做题，再看答案）</h2>
+<p><strong>下面 4 道题对应这两条新闻报道，题目供听力练习。先合上稿子盲听整篇，边听边选；选完再对答案。</strong></p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>题号</th>
+<th>题目</th>
+<th>选项</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Q1</td>
+<td>Where was the black cat found?</td>
+<td>A) At a supermarket. B) Under the engine cover of a car. C) In a school playground. D) At a construction site.</td>
+</tr>
+<tr>
+<td>Q2</td>
+<td>What do we learn about the cat at the end of the news report?</td>
+<td>A) It ran away again. B) It was sent to a charity. C) It was reunited with its owner. D) It was adopted by Mr King.</td>
+</tr>
+<tr>
+<td>Q3</td>
+<td>What will Fayetteville witness in less than a month?</td>
+<td>A) A new university campus. B) A chocolate factory. C) The Special Olympics Spring Games. D) A charity rescue operation.</td>
+</tr>
+<tr>
+<td>Q4</td>
+<td>What did Benjamin Covasa say is rewarding to see?</td>
+<td>A) Athletes with special needs triumph in the games. B) Volunteers signing up online. C) Children playing in the fun tent. D) A record number of events.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>答案：</strong> Q1 <strong>B</strong> ｜ Q2 <strong>C</strong> ｜ Q3 <strong>C</strong> ｜ Q4 <strong>A</strong></p>
+<blockquote>
+<p>说明：题目里的干扰项（A supermarket / A chocolate factory / At a construction site 等）是照四级新闻题的常见套路设计的——<strong>用同场另一条新闻的词来当干扰</strong>。你听到 engine cover 就直接选 B，不要因为整篇里出现过 university、charity 就犹豫。<br />
+这 4 题的答案依据都能在第一节原文里逐字找到，不是猜的。</p>
+</blockquote>
+<hr />
+<h2>三、逐句对照（听不清再看）</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>英文</th>
+<th>中文</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>A terrified cat has survived a five-mile round trip under the engine cover of a car on a school run.</td>
+<td>一只受惊的猫在一趟送孩子上学的路上，躲在一辆汽车的引擎盖下，经历了一次五英里的往返旅程还活了下来。</td>
+</tr>
+<tr>
+<td>2</td>
+<td>The black cat was found curled up under the engine cover of David King's car when he decided to do an oil check after dropping his grandson off at school in Kent.</td>
+<td>大卫·金在肯特郡送完孙子上学后决定检查一下机油，这时他发现那只黑猫蜷在他的车引擎盖下面。</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Mr King's wife said her husband had come running in and was shouting for me to come and have a look.</td>
+<td>金的妻子说，丈夫跑进屋来，大喊着让我过去看看。</td>
+</tr>
+<tr>
+<td>4</td>
+<td>We weren't even sure it was alive, so I gently pushed it with a stick to check it was breathing, and saw it was a terrified little cat.</td>
+<td>我们甚至不确定它还活着，所以我用一根棍子轻轻碰了碰它，确认它在呼吸，才发现这是一只吓坏了的小猫。</td>
+</tr>
+<tr>
+<td>5</td>
+<td>It reversed even further into the engine and was stuck.</td>
+<td>它反而更往发动机深处缩进去，卡住了。</td>
+</tr>
+<tr>
+<td>6</td>
+<td>I tried to reach it, but it was too far down, and there wasn't any way I could get it out.</td>
+<td>我试着去够它，但它藏得太深，我根本没办法把它弄出来。</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Following a rescue by UK charity Cats Protection, the four-year-old cat was later reunited with its owner, Mr King's neighbour.</td>
+<td>在英国慈善机构「猫咪保护」的救援之后，这只四岁的猫后来和它的主人、也就是金的邻居团聚了。</td>
+</tr>
+<tr>
+<td>8</td>
+<td>In less than a month, the Special Olympics Spring Games will make a return to Fayetteville.</td>
+<td>不到一个月，特奥会春季运动会将重返费耶特维尔。</td>
+</tr>
+<tr>
+<td>9</td>
+<td>The games are coming back for the first time in five years.</td>
+<td>这项赛事是五年来第一次回归。</td>
+</tr>
+<tr>
+<td>10</td>
+<td>The event will take place at Methodist University.</td>
+<td>比赛将在卫理公会大学举行。</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Event organiser Benjamin Covasa says he's excited that athletes will get a chance to come back and demonstrate their abilities.</td>
+<td>赛事组织者本杰明·科瓦萨说，他很高兴运动员们有机会回来展示他们的能力。</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Organisers expect about a hundred athletes will come out to compete in Fayetteville.</td>
+<td>组织者预计大约有一百名运动员会来到费耶特维尔参赛。</td>
+</tr>
+<tr>
+<td>13</td>
+<td>They will have a variety of events to choose from, including running, throwing and jumping.</td>
+<td>他们将有多种项目可选，包括跑步、投掷和跳跃。</td>
+</tr>
+<tr>
+<td>14</td>
+<td>There will also be a fun tent for children.</td>
+<td>现场还会为孩子们设一个趣味帐篷。</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Covasa said it's rewarding to see athletes with special needs triumph in the games.</td>
+<td>科瓦萨说，看到有特殊需要的运动员在比赛中取胜，是很值得的。</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2>四、词汇表（26 条，先听再查）</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>词/短语</th>
+<th>意思</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>terrified</td>
+<td>极度害怕的、受惊的（比 afraid 强得多）</td>
+</tr>
+<tr>
+<td>round trip</td>
+<td>往返、一来一回</td>
+</tr>
+<tr>
+<td>engine cover</td>
+<td>引擎盖（英式说法，美式多说 hood）</td>
+</tr>
+<tr>
+<td>school run</td>
+<td>接送孩子上下学的那趟路（英式常用，四级高频场景词）</td>
+</tr>
+<tr>
+<td>curl up</td>
+<td>蜷起来、缩成一团</td>
+</tr>
+<tr>
+<td>oil check</td>
+<td>检查机油</td>
+</tr>
+<tr>
+<td>drop somebody off</td>
+<td>把某人送到某处放下</td>
+</tr>
+<tr>
+<td>come running in</td>
+<td>跑进来（come + V-ing，表示来的方式）</td>
+</tr>
+<tr>
+<td>have a look</td>
+<td>看一眼</td>
+</tr>
+<tr>
+<td>gently</td>
+<td>轻轻地、小心地</td>
+</tr>
+<tr>
+<td>breathe / breathing</td>
+<td>呼吸；在呼吸</td>
+</tr>
+<tr>
+<td>reverse</td>
+<td>倒车；这里是「往后退、缩回去」</td>
+</tr>
+<tr>
+<td>be stuck</td>
+<td>卡住、动不了</td>
+</tr>
+<tr>
+<td>reach</td>
+<td>够得着（这里不是「到达」）</td>
+</tr>
+<tr>
+<td>following</td>
+<td>在……之后（介词，等于 after）</td>
+</tr>
+<tr>
+<td>charity</td>
+<td>慈善机构</td>
+</tr>
+<tr>
+<td>be reunited with</td>
+<td>和……重新团聚（新闻高频被动）</td>
+</tr>
+<tr>
+<td>owner</td>
+<td>主人</td>
+</tr>
+<tr>
+<td>make a return to</td>
+<td>重返、回归某地</td>
+</tr>
+<tr>
+<td>take place</td>
+<td>举行、发生</td>
+</tr>
+<tr>
+<td>organiser / organizer</td>
+<td>组织者</td>
+</tr>
+<tr>
+<td>demonstrate</td>
+<td>展示、表现出</td>
+</tr>
+<tr>
+<td>a variety of</td>
+<td>多种多样的</td>
+</tr>
+<tr>
+<td>event</td>
+<td>比赛项目；活动（四级里两个意思都考）</td>
+</tr>
+<tr>
+<td>triumph</td>
+<td>获胜、得胜（动词/名词）</td>
+</tr>
+<tr>
+<td>rewarding</td>
+<td>值得的、有回报感的</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2>五、怎么用（每天 10 分钟，四天一轮）</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>天</th>
+<th>做什么</th>
+<th>多少分钟</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>第 1 天</td>
+<td>盲听 原速版，边听边做第二节那 4 道题。听不懂就猜，不暂停。听完对答案。</td>
+<td>6</td>
+</tr>
+<tr>
+<td>第 2 天</td>
+<td>逐句精听：对着第三节表格，用 整篇录音 一句一句过。卡住的句子重复三次再看中文。</td>
+<td>10</td>
+</tr>
+<tr>
+<td>第 3 天</td>
+<td>跟读 慢速版，出声跟一遍，再跟整篇跟一遍。重点读顺 <code>engine cover / school run / be reunited with / a variety of</code>。</td>
+<td>8</td>
+</tr>
+<tr>
+<td>第 4 天</td>
+<td>只听 原速版，不看稿子，能听懂 80% 就换下一篇；听不懂就回第 2 天。</td>
+<td>5</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>难点只有三个，先盯这三个</strong>：① 英式连读 <code>under the engine cover</code> 会粘成一片；② <code>was found curled up</code> 是被动+分词，听不出主语别慌，抓 <code>curled up</code> 就够；③ 数字 <code>five-mile / four-year-old / a hundred</code> 会连读并且有重音，注意听重音落在哪个词。</p>
+<blockquote>
+<p>本页使用月下合成朗读，供跟读练习。原文来源见上方说明。</p>
+</blockquote>
+</article>
+<footer><a href="../../../index.html#listen">← 返回听读库</a><a href="#top">回到开头 ↑</a></footer>
+</main>
+<script>
+const item={"group":"listen","title":"四级听力 · 两条新闻","en":"News reports · Section A","tag":"月下精听　03","folder":"library/listen/03-CET4真题-两条新闻报道","tracks":[["原速","①整篇_月下音色.mp3",102.16],["慢速","②慢速085_月下音色.mp3",120.171]],"films":[],"read":"library/listen/03-CET4真题-两条新闻报道/read.html"}, lines=[];
+const $=s=>document.querySelector(s), au=$('#au'), txt=$('#lines'), hint=$('#hint');
+let track=0,active=-1,stopAt=-1,follow=true;
+function tryPlay(){au.play().catch(e=>{if(e.name!=='AbortError')hint.textContent='播放没有开始。请点播放器的播放键重试。'})}
+function loadTrack(n,play=false){
+  const t=track<2&&n<2&&au.duration?au.currentTime/au.duration:0;
+  track=n;stopAt=-1;active=-1;
+  document.querySelectorAll('.track').forEach((btn,i)=>btn.setAttribute('aria-pressed',i===n));
+  au.src=item.tracks[n][1];au.currentTime=t*item.tracks[n][2];
+  if(play) tryPlay();
+}
+item.tracks.forEach(([label],i)=>{
+ const b=document.createElement('button');b.className='track';b.textContent=label;
+ b.onclick=()=>{if(track!==i)loadTrack(i,true);else{stopAt=-1;tryPlay()}};
+ $('.controls').append(b);
+});
+if(item.group==='press'){
+ const b=document.createElement('button');b.id='zh';b.textContent='显示中文';b.setAttribute('aria-expanded','false');
+ b.onclick=()=>{const hidden=txt.classList.toggle('hide');b.textContent=hidden?'显示中文':'隐藏中文';b.setAttribute('aria-expanded',String(!hidden))};
+ $('.controls').append(b);
+}
+loadTrack(0);
+if(lines.length){
+ const total=lines[lines.length-1].end;
+ const scale=()=>item.tracks[track][2]/total;
+ hint.textContent='点一句，单独听这一句。点原速或慢速，接着听整篇。';
+ const followBtn=document.createElement('button');followBtn.textContent='跟随';followBtn.setAttribute('aria-pressed','true');
+ followBtn.onclick=()=>{follow=!follow;followBtn.setAttribute('aria-pressed',String(follow))};
+ $('.controls').insertBefore(followBtn,$('#zh'));
+ const rows=lines.map((line,i)=>{
+  const row=document.createElement('button');row.className='row';
+  const no=document.createElement('i'),body=document.createElement('span');
+  no.textContent=String(i+1).padStart(2,'0');
+  body.textContent=line.en||line.text;
+  if(line.en)body.lang='en';else body.style.fontStyle='normal';
+  if(line.zh){const zh=document.createElement('strong');zh.lang='zh';zh.textContent=line.zh;body.append(zh)}
+  row.append(no,body);txt.append(row);
+  row.onclick=()=>{stopAt=line.end*scale();au.currentTime=line.start*scale();highlight(i);tryPlay()};
+  return row;
+ });
+ function highlight(i){
+  if(active===i&&rows[i]?.classList.contains('active'))return;
+  active=i;rows.forEach((r,k)=>r.classList.toggle('active',k===i));
+  const row=rows[i];if(!row||!follow||au.paused||stopAt>=0)return;
+  const box=row.getBoundingClientRect();
+  if(box.bottom>innerHeight-35||box.top<$('.bar').offsetHeight+12)row.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+ }
+ function tick(){
+  if(stopAt>0&&au.currentTime>=stopAt-.018){const end=stopAt;stopAt=-1;au.pause();au.currentTime=end;return}
+  if(au.paused)return;
+  const t=au.currentTime/scale();
+  highlight(lines.findIndex(x=>x.start<=t&&x.end>t));
+ }
+ let raf;
+ function walk(){tick();if(!au.paused)raf=requestAnimationFrame(walk)}
+ au.onplaying=()=>{cancelAnimationFrame(raf);walk()};
+ au.ontimeupdate=tick;
+ au.onended=()=>{stopAt=-1;highlight(-1)};
+}
+const note=$('#more');
+if(note.children.length){
+ const parts=[...note.children];let section;
+ for(const part of parts){
+  if(part.tagName==='H1'){part.remove();continue}
+  if(part.tagName==='H2'){
+   section=document.createElement('details');
+   const s=document.createElement('summary');s.textContent=part.textContent;
+   section.append(s);note.append(section);part.remove()
+  }else if(section)section.append(part);
+ }
+ if(item.group==='listen'){
+  hint.textContent='先听一遍。需要时，展开下面的英文原文或逐句对照。';
+  note.querySelectorAll(':scope > blockquote,:scope > hr').forEach(x=>x.hidden=true);
+  const info=document.createElement('details');
+  info.innerHTML='<summary>文本出处</summary>';
+  note.querySelectorAll(':scope > blockquote').forEach(x=>{x.hidden=false;info.append(x)});
+  if(info.children.length>1)note.append(info);
+ }
+}
+</script>
+</body></html>

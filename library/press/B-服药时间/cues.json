@@ -1,0 +1,139 @@
+{
+  "title": "B 篇 · 服药时间为什么重要",
+  "total": 148.48,
+  "cues": [
+    {
+      "i": 1,
+      "en": "All living organisms on Earth are exposed to a 24-hour day-night cycle.",
+      "zh": "地球上所有生物都处在 24 小时的昼夜循环之中。",
+      "start": 0.0,
+      "end": 5.92
+    },
+    {
+      "i": 2,
+      "en": "This cycle is the reason why people rest at night and are active during the day.",
+      "zh": "这个循环是人们夜里休息、白天活动的原因。",
+      "start": 5.92,
+      "end": 11.32
+    },
+    {
+      "i": 3,
+      "en": "Consequently, all human body functions also follow this daily rhythm, and the timing of behaviors like exercise or food intake can significantly influence your health.",
+      "zh": "因此，人体所有功能也遵循这一日常节律，而运动或进食等行为的时间安排会显著影响你的健康。",
+      "start": 11.32,
+      "end": 23.36
+    },
+    {
+      "i": 4,
+      "en": "For example, eating at night can lead to weight gain over time because food intake at night leads to increased fat storage.",
+      "zh": "例如，夜间进食久而久之会导致体重增加，因为夜间摄入食物会增加脂肪储存。",
+      "start": 23.36,
+      "end": 33.6
+    },
+    {
+      "i": 5,
+      "en": "Many drug targets in the body follow a 24-hour cycle, too.",
+      "zh": "人体内许多药物靶点也遵循 24 小时周期。",
+      "start": 33.6,
+      "end": 37.84
+    },
+    {
+      "i": 6,
+      "en": "This means that the specific proteins a drug is designed to modify can react differently to the medicine over the course of a 24-hour time period.",
+      "zh": "这意味着，药物设计用来修饰的那些特定蛋白质，在 24 小时的时间跨度内对药物的反应可能不同。",
+      "start": 37.84,
+      "end": 46.56
+    },
+    {
+      "i": 7,
+      "en": "Because how the body responds to a drug can differ depending on the time it is taken, it logically follows that taking medicines at specific times could help increase their effectiveness and reduce unwanted side effects.",
+      "zh": "由于人体对药物的反应会因服药时间不同而不同，顺理成章地，在特定时间服药有助于提高药效、减少不良副作用。",
+      "start": 46.56,
+      "end": 62.84
+    },
+    {
+      "i": 8,
+      "en": "When doctors prescribe medicine for people, they rarely consider the best time to take it.",
+      "zh": "医生给病人开药时，很少考虑最佳服药时间。",
+      "start": 62.84,
+      "end": 68.84
+    },
+    {
+      "i": 9,
+      "en": "There are two main reasons for that oversight.",
+      "zh": "这一疏忽主要有两个原因。",
+      "start": 68.84,
+      "end": 72.08
+    },
+    {
+      "i": 10,
+      "en": "First, many physicians are not aware that some drugs work better during a specific time of the day.",
+      "zh": "第一，许多医生并不知道有些药物在一天中的特定时段效果更好。",
+      "start": 72.08,
+      "end": 79.72
+    },
+    {
+      "i": 11,
+      "en": "And second, most drugs have not been studied for possible different effects during a 24-hour cycle.",
+      "zh": "第二，大多数药物还没有针对 24 小时周期内可能存在的不同效果进行过研究。",
+      "start": 79.72,
+      "end": 86.92
+    },
+    {
+      "i": 12,
+      "en": "Therefore, patients are directed to take most drugs during the morning or evening primarily to ensure compliance.",
+      "zh": "因此，指导病人早晚服药，主要是为了确保依从性。",
+      "start": 86.92,
+      "end": 95.36
+    },
+    {
+      "i": 13,
+      "en": "Over 50 years ago, researchers found that the cholesterol drug simvastatin is more effective at lowering cholesterol levels when taken at night rather than during the day.",
+      "zh": "50 多年前，研究人员发现降胆固醇药物辛伐他汀在夜间服用比白天服用降胆固醇效果更好。",
+      "start": 95.36,
+      "end": 107.16
+    },
+    {
+      "i": 14,
+      "en": "This is because the liver enzyme these drugs target is more active at night.",
+      "zh": "这是因为这些药物作用的肝脏酶在夜间更活跃。",
+      "start": 107.16,
+      "end": 111.72
+    },
+    {
+      "i": 15,
+      "en": "Taking medicine at the wrong time can even cause harm.",
+      "zh": "在错误的时间服药甚至可能造成伤害。",
+      "start": 111.72,
+      "end": 115.88
+    },
+    {
+      "i": 16,
+      "en": "My colleagues and I wondered whether midazolam, the most common sedative used in surgical procedures worldwide, might interfere with the internal clock that protects the heart at night.",
+      "zh": "我和同事想知道，咪达唑仑——全世界外科手术中最常用的镇静剂——是否会干扰夜间保护心脏的生物钟。",
+      "start": 115.88,
+      "end": 129.24
+    },
+    {
+      "i": 17,
+      "en": "Currently, there are no guidelines regarding when midazolam should be administered.",
+      "zh": "目前，关于咪达唑仑应该在什么时候给药，还没有任何指南。",
+      "start": 129.24,
+      "end": 134.28
+    },
+    {
+      "i": 18,
+      "en": "More research is needed to determine the best times to administer treatments for different diseases.",
+      "zh": "需要更多研究来确定不同疾病的最佳治疗时间。",
+      "start": 134.28,
+      "end": 140.6
+    },
+    {
+      "i": 19,
+      "en": "I believe taking drug timing into account could help make treatments more effective and help more people worldwide.",
+      "zh": "我相信，把用药时间考虑进去，能帮助治疗更有效，也能帮助全世界更多的人。",
+      "start": 140.6,
+      "end": 148.48
+    }
+  ]
+}

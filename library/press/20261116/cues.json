@@ -1,0 +1,111 @@
+{
+  "title": "CET4 真题新闻 · 猫与特奥会",
+  "total": 93.96,
+  "cues": [
+    {
+      "i": 1,
+      "en": "A terrified cat has survived a five-mile round trip under the engine cover of a car on a school run.",
+      "zh": "一只受惊的猫在一趟送孩子上学的路上，躲在一辆汽车的引擎盖下，经历了一次五英里的往返旅程还活了下来。",
+      "start": 0.0,
+      "end": 8.04
+    },
+    {
+      "i": 2,
+      "en": "The black cat was found curled up under the engine cover of David King's car when he decided to do an oil check after dropping his grandson off at school in Kent.",
+      "zh": "大卫·金在肯特郡送完孙子上学后决定检查一下机油，这时他发现那只黑猫蜷在他的车引擎盖下面。",
+      "start": 8.04,
+      "end": 18.2
+    },
+    {
+      "i": 3,
+      "en": "Mr King's wife said her husband had come running in and was shouting for me to come and have a look.",
+      "zh": "金的妻子说，丈夫跑进屋来，大喊着让我过去看看。",
+      "start": 18.2,
+      "end": 24.36
+    },
+    {
+      "i": 4,
+      "en": "We weren't even sure it was alive, so I gently pushed it with a stick to check it was breathing, and saw it was a terrified little cat.",
+      "zh": "我们甚至不确定它还活着，所以我用一根棍子轻轻碰了碰它，确认它在呼吸，才发现这是一只吓坏了的小猫。",
+      "start": 24.36,
+      "end": 32.2
+    },
+    {
+      "i": 5,
+      "en": "It reversed even further into the engine and was stuck.",
+      "zh": "它反而更往发动机深处缩进去，卡住了。",
+      "start": 32.2,
+      "end": 36.28
+    },
+    {
+      "i": 6,
+      "en": "I tried to reach it, but it was too far down, and there wasn't any way I could get it out.",
+      "zh": "我试着去够它，但它藏得太深，我根本没办法把它弄出来。",
+      "start": 36.28,
+      "end": 40.72
+    },
+    {
+      "i": 7,
+      "en": "Following a rescue by UK charity Cats Protection, the four-year-old cat was later reunited with its owner, Mr King's neighbour.",
+      "zh": "在英国慈善机构「猫咪保护」的救援之后，这只四岁的猫后来和它的主人、也就是金的邻居团聚了。",
+      "start": 40.72,
+      "end": 49.68
+    },
+    {
+      "i": 8,
+      "en": "In less than a month, the Special Olympics Spring Games will make a return to Fayetteville.",
+      "zh": "不到一个月，特奥会春季运动会将重返费耶特维尔。",
+      "start": 49.68,
+      "end": 54.96
+    },
+    {
+      "i": 9,
+      "en": "The games are coming back for the first time in five years.",
+      "zh": "这项赛事是五年来第一次回归。",
+      "start": 54.96,
+      "end": 59.48
+    },
+    {
+      "i": 10,
+      "en": "The event will take place at Methodist University.",
+      "zh": "比赛将在卫理公会大学举行。",
+      "start": 59.48,
+      "end": 62.88
+    },
+    {
+      "i": 11,
+      "en": "Event organiser Benjamin Covasa says he's excited that athletes will get a chance to come back and demonstrate their abilities.",
+      "zh": "赛事组织者本杰明·科瓦萨说，他很高兴运动员们有机会回来展示他们的能力。",
+      "start": 62.88,
+      "end": 71.24
+    },
+    {
+      "i": 12,
+      "en": "Organisers expect about a hundred athletes will come out to compete in Fayetteville.",
+      "zh": "组织者预计大约有一百名运动员会来到费耶特维尔参赛。",
+      "start": 71.24,
+      "end": 77.28
+    },
+    {
+      "i": 13,
+      "en": "They will have a variety of events to choose from, including running, throwing and jumping.",
+      "zh": "他们将有多种项目可选，包括跑步、投掷和跳跃。",
+      "start": 77.28,
+      "end": 83.32
+    },
+    {
+      "i": 14,
+      "en": "There will also be a fun tent for children.",
+      "zh": "现场还会为孩子们设一个趣味帐篷。",
+      "start": 83.32,
+      "end": 86.52
+    },
+    {
+      "i": 15,
+      "en": "Covasa said it's rewarding to see athletes with special needs triumph in the games.",
+      "zh": "科瓦萨说，看到有特殊需要的运动员在比赛中取胜，是很值得的。",
+      "start": 86.52,
+      "end": 93.96
+    }
+  ]
+}

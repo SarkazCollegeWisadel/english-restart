@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#faf8f2">
+<title>引擎盖下的猫与特奥会 · 英语重启</title>
+<style>
+:root{--paper:#faf8f2;--ink:#252d2c;--red:#993d24;--quiet:#70695f;--line:#dbd6ca;--ser:Georgia,"Times New Roman","Songti SC",SimSun,serif}*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.8 system-ui,"Microsoft YaHei",sans-serif}
+main{width:min(760px,92%);margin:0 auto 5rem}
+header{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);align-items:center;padding:18px 0 15px;font-size:14px}
+a{color:var(--red);text-decoration:none}
+h1{font:normal clamp(32px,5.4vw,48px)/1.35 var(--ser);margin:40px 0 8px}
+h1 em{display:block;color:var(--red);font-size:.75em;margin-top:8px;letter-spacing:-.02em}
+small{color:var(--quiet);display:block;line-height:1.65}
+.bar{position:sticky;top:0;background:var(--paper);padding:10px 0 6px;z-index:1;border-bottom:1px solid var(--line);margin-top:16px}
+button,summary{cursor:pointer;font:inherit;color:inherit}
+.controls{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+button{background:none;border:none;padding:8px 12px;font-size:14px;min-height:42px}
+.controls button{border-radius:30px}
+#zh{margin-left:auto;color:var(--red);border:1px solid var(--line)}
+.controls [aria-pressed=true]{background:#273c38;color:white}
+audio{display:block;width:100%;height:44px;margin-top:6px}
+#hint{margin:15px 0 0;font-size:13px;color:var(--quiet)}
+.row{display:grid;grid-template-columns:2.2em minmax(0,1fr);width:100%;text-align:left;font:italic 21px/1.6 var(--ser);padding:18px 8px;border-bottom:1px solid var(--line);scroll-margin-block:180px 38px;transition:background-color .22s}
+.row i{font:normal 13px/2.6 var(--ser);color:var(--quiet)}
+.row strong{display:block;font:400 16px/1.75 system-ui,"Microsoft YaHei",sans-serif;margin-top:8px;color:#655c51}
+.hide strong{display:none}
+.row.active{background:#f3e6d4;color:var(--red);box-shadow:inset 3px 0 var(--red)}
+.row:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--red)}
+@media(hover:hover){.row:hover{background:#f4eee1}}
+#more{overflow-wrap:anywhere}#more h1{font-size:1.55em}#more h2{font-size:1.18em;margin-top:42px}
+#more p{font:19px/1.8 var(--ser)}#more li{margin:10px 0}
+#more blockquote{margin:1em 0;color:var(--quiet);border-left:2px solid var(--line);padding-left:12px}
+#more blockquote p{font-size:15px}#more strong{color:var(--red)}
+table{border-collapse:collapse;width:100%;font-size:15px}td,th{text-align:left;min-width:7em;padding:10px;vertical-align:top;border:1px solid var(--line)}td:first-child,th:first-child{min-width:2.1em}
+.table{overflow-x:auto;max-width:100%}hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+#more h2,#more details{scroll-margin-top:145px}
+footer{display:flex;justify-content:space-between;margin-top:4rem;font-size:14px}
+summary{font-weight:600;color:#753420;padding:15px 0;border-top:1px solid var(--line)}
+#more>details:first-child{margin-top:24px}
+@media(max-width:580px){h1{font-size:28px;margin-top:24px}.row{font-size:19px;grid-template-columns:1.8em 1fr}.row strong{font-size:15px}main{width:91%}td,th{padding:7px}button{padding-inline:10px}.controls{gap:4px}}
+</style>
+</head>
+<body>
+<main>
+<header><a href="../../../index.html#press">← 返回听读库</a><span>报纸　04 · 两条新闻</span></header>
+<h1>引擎盖下的猫与特奥会<em lang="en">A cat under the hood &amp; the Special Olympics</em></h1>
+<small>2025 年 12 月 CET4 听力第二套 · Section A</small>
+<div class="bar">
+<div class="controls"></div>
+<audio id="au" controls preload="metadata" aria-label="听读播放器"></audio>
+</div>
+<p id="hint"></p>
+<div id="lines" class="hide"></div>
+<article id="more"></article>
+<footer><a href="../../../index.html#press">← 返回听读库</a><a href="#top">回到开头 ↑</a></footer>
+</main>
+<script>
+const item={"group":"press","title":"引擎盖下的猫与特奥会","en":"A cat under the hood & the Special Olympics","tag":"报纸　04 · 两条新闻","folder":"library/press/20261116","tracks":[["原速","full_en.mp3",93.96],["慢速","slow_en.mp3",110.527]],"films":[],"read":"library/press/20261116/newspaper.html"}, lines=[{"i":1,"en":"A terrified cat has survived a five-mile round trip under the engine cover of a car on a school run.","zh":"一只受惊的猫在一趟送孩子上学的路上，躲在一辆汽车的引擎盖下，经历了一次五英里的往返旅程还活了下来。","start":0.0,"end":8.04},{"i":2,"en":"The black cat was found curled up under the engine cover of David King's car when he decided to do an oil check after dropping his grandson off at school in Kent.","zh":"大卫·金在肯特郡送完孙子上学后决定检查一下机油，这时他发现那只黑猫蜷在他的车引擎盖下面。","start":8.04,"end":18.2},{"i":3,"en":"Mr King's wife said her husband had come running in and was shouting for me to come and have a look.","zh":"金的妻子说，丈夫跑进屋来，大喊着让我过去看看。","start":18.2,"end":24.36},{"i":4,"en":"We weren't even sure it was alive, so I gently pushed it with a stick to check it was breathing, and saw it was a terrified little cat.","zh":"我们甚至不确定它还活着，所以我用一根棍子轻轻碰了碰它，确认它在呼吸，才发现这是一只吓坏了的小猫。","start":24.36,"end":32.2},{"i":5,"en":"It reversed even further into the engine and was stuck.","zh":"它反而更往发动机深处缩进去，卡住了。","start":32.2,"end":36.28},{"i":6,"en":"I tried to reach it, but it was too far down, and there wasn't any way I could get it out.","zh":"我试着去够它，但它藏得太深，我根本没办法把它弄出来。","start":36.28,"end":40.72},{"i":7,"en":"Following a rescue by UK charity Cats Protection, the four-year-old cat was later reunited with its owner, Mr King's neighbour.","zh":"在英国慈善机构「猫咪保护」的救援之后，这只四岁的猫后来和它的主人、也就是金的邻居团聚了。","start":40.72,"end":49.68},{"i":8,"en":"In less than a month, the Special Olympics Spring Games will make a return to Fayetteville.","zh":"不到一个月，特奥会春季运动会将重返费耶特维尔。","start":49.68,"end":54.96},{"i":9,"en":"The games are coming back for the first time in five years.","zh":"这项赛事是五年来第一次回归。","start":54.96,"end":59.48},{"i":10,"en":"The event will take place at Methodist University.","zh":"比赛将在卫理公会大学举行。","start":59.48,"end":62.88},{"i":11,"en":"Event organiser Benjamin Covasa says he's excited that athletes will get a chance to come back and demonstrate their abilities.","zh":"赛事组织者本杰明·科瓦萨说，他很高兴运动员们有机会回来展示他们的能力。","start":62.88,"end":71.24},{"i":12,"en":"Organisers expect about a hundred athletes will come out to compete in Fayetteville.","zh":"组织者预计大约有一百名运动员会来到费耶特维尔参赛。","start":71.24,"end":77.28},{"i":13,"en":"They will have a variety of events to choose from, including running, throwing and jumping.","zh":"他们将有多种项目可选，包括跑步、投掷和跳跃。","start":77.28,"end":83.32},{"i":14,"en":"There will also be a fun tent for children.","zh":"现场还会为孩子们设一个趣味帐篷。","start":83.32,"end":86.52},{"i":15,"en":"Covasa said it's rewarding to see athletes with special needs triumph in the games.","zh":"科瓦萨说，看到有特殊需要的运动员在比赛中取胜，是很值得的。","start":86.52,"end":93.96}];
+const $=s=>document.querySelector(s), au=$('#au'), txt=$('#lines'), hint=$('#hint');
+let track=0,active=-1,stopAt=-1,follow=true;
+function tryPlay(){au.play().catch(e=>{if(e.name!=='AbortError')hint.textContent='播放没有开始。请点播放器的播放键重试。'})}
+function loadTrack(n,play=false){
+  const t=track<2&&n<2&&au.duration?au.currentTime/au.duration:0;
+  track=n;stopAt=-1;active=-1;
+  document.querySelectorAll('.track').forEach((btn,i)=>btn.setAttribute('aria-pressed',i===n));
+  au.src=item.tracks[n][1];au.currentTime=t*item.tracks[n][2];
+  if(play) tryPlay();
+}
+item.tracks.forEach(([label],i)=>{
+ const b=document.createElement('button');b.className='track';b.textContent=label;
+ b.onclick=()=>{if(track!==i)loadTrack(i,true);else{stopAt=-1;tryPlay()}};
+ $('.controls').append(b);
+});
+if(item.group==='press'){
+ const b=document.createElement('button');b.id='zh';b.textContent='显示中文';b.setAttribute('aria-expanded','false');
+ b.onclick=()=>{const hidden=txt.classList.toggle('hide');b.textContent=hidden?'显示中文':'隐藏中文';b.setAttribute('aria-expanded',String(!hidden))};
+ $('.controls').append(b);
+}
+loadTrack(0);
+if(lines.length){
+ const total=lines[lines.length-1].end;
+ const scale=()=>item.tracks[track][2]/total;
+ hint.textContent='点一句，单独听这一句。点原速或慢速，接着听整篇。';
+ const followBtn=document.createElement('button');followBtn.textContent='跟随';followBtn.setAttribute('aria-pressed','true');
+ followBtn.onclick=()=>{follow=!follow;followBtn.setAttribute('aria-pressed',String(follow))};
+ $('.controls').insertBefore(followBtn,$('#zh'));
+ const rows=lines.map((line,i)=>{
+  const row=document.createElement('button');row.className='row';
+  const no=document.createElement('i'),body=document.createElement('span');
+  no.textContent=String(i+1).padStart(2,'0');
+  body.textContent=line.en||line.text;
+  if(line.en)body.lang='en';else body.style.fontStyle='normal';
+  if(line.zh){const zh=document.createElement('strong');zh.lang='zh';zh.textContent=line.zh;body.append(zh)}
+  row.append(no,body);txt.append(row);
+  row.onclick=()=>{stopAt=line.end*scale();au.currentTime=line.start*scale();highlight(i);tryPlay()};
+  return row;
+ });
+ function highlight(i){
+  if(active===i&&rows[i]?.classList.contains('active'))return;
+  active=i;rows.forEach((r,k)=>r.classList.toggle('active',k===i));
+  const row=rows[i];if(!row||!follow||au.paused||stopAt>=0)return;
+  const box=row.getBoundingClientRect();
+  if(box.bottom>innerHeight-35||box.top<$('.bar').offsetHeight+12)row.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+ }
+ function tick(){
+  if(stopAt>0&&au.currentTime>=stopAt-.018){const end=stopAt;stopAt=-1;au.pause();au.currentTime=end;return}
+  if(au.paused)return;
+  const t=au.currentTime/scale();
+  highlight(lines.findIndex(x=>x.start<=t&&x.end>t));
+ }
+ let raf;
+ function walk(){tick();if(!au.paused)raf=requestAnimationFrame(walk)}
+ au.onplaying=()=>{cancelAnimationFrame(raf);walk()};
+ au.ontimeupdate=tick;
+ au.onended=()=>{stopAt=-1;highlight(-1)};
+}
+const note=$('#more');
+if(note.children.length){
+ const parts=[...note.children];let section;
+ for(const part of parts){
+  if(part.tagName==='H1'){part.remove();continue}
+  if(part.tagName==='H2'){
+   section=document.createElement('details');
+   const s=document.createElement('summary');s.textContent=part.textContent;
+   section.append(s);note.append(section);part.remove()
+  }else if(section)section.append(part);
+ }
+ if(item.group==='listen'){
+  hint.textContent='先听一遍。需要时，展开下面的英文原文或逐句对照。';
+  note.querySelectorAll(':scope > blockquote,:scope > hr').forEach(x=>x.hidden=true);
+  const info=document.createElement('details');
+  info.innerHTML='<summary>文本出处</summary>';
+  note.querySelectorAll(':scope > blockquote').forEach(x=>{x.hidden=false;info.append(x)});
+  if(info.children.length>1)note.append(info);
+ }
+}
+</script>
+</body></html>
